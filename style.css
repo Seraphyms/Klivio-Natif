@@ -24,7 +24,8 @@ nav{
     align-items: center;
     flex-direction: row;
     align-items:center;
-    padding: 20px 10px;
+    padding-top: 1.2vw;
+    padding-bottom: 1.2vw;
     color: white;
 }
 
@@ -39,7 +40,7 @@ nav{
 }
 
 #logoFenetre img{
-    height: 35px;
+    height: 2vw;
     margin-left: 10px;
 }
 
@@ -67,15 +68,16 @@ nav input::placeholder{
 
 nav form img{
     position: absolute;
-    left: 62.5%;
-    top: 33px;
+    left: 62.2%;
+    top: 3.7%;
 }
 
 #buttons{
     justify-self: end;
     display:flex;
     flex-wrap: wrap;
-    margin-right: 5.5vw;
+    align-items: self-end;
+    padding-right: 6vw;
     gap: 1vw;
 }
 
@@ -105,7 +107,7 @@ header::before{
     position: absolute;
     inset:0;
     z-index:1;
-    background: linear-gradient(45deg,hsla(147, 69%, 57%, 0.738), #15b6e2ca);
+    background: linear-gradient(94.01deg, rgba(68, 221, 138, 0.8) 3.11%, rgba(21, 183, 226, 0.8) 98.45%);
 }
 
 header h1{
@@ -164,6 +166,7 @@ header button{
 /*txt articles*/
 article{
     width: 18vw;
+    min-width: 300px;
 }
 
 .textContainer{
@@ -182,11 +185,11 @@ article{
 
 .textContainer p{
     margin: 0;
-    font-size: 0.9vw;
+    font-size: 1em;
 
 }
 
-.textContainer img, .note{
+.textContainer img, .note{ 
     height: 20px;
     width:min-content;
     margin: 0;
@@ -200,6 +203,7 @@ article{
 
 .imgContainer img{
     width: 18vw;
+    min-width: 300px;
 }
 
 /*étiquette prix*/
@@ -208,7 +212,7 @@ article{
     justify-content: center;
     align-items: center;
     border-radius: 50px;
-    padding: 2px 15px 0px 15px;
+    padding: 4px 15px 4px 15px;
     color: white;
     bottom: -8%;
     right: 5%;
@@ -225,12 +229,14 @@ article{
     font-size: 15px;
     font-weight: 400;
     padding: 0;
+    margin:0;
     margin-left: 5px;
 }
 
 /*+ recente */
 #Recent .prix{
     background-color: white;
+    box-shadow: 5px 5px 5px #00000031;
     color: #152237;
 }
 
@@ -490,7 +496,16 @@ footer{
     padding: 50px;
 }
 
-.partOfFoot{
+#partOfFoot1{
+    width: 100vw;
+    box-sizing: border-box;
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    justify-items:center;
+}
+
+#partOfFoot2{
     width: 85vw;
     display: flex;
     flex-direction: row;
@@ -507,7 +522,7 @@ footer{
     display: flex;
     flex-direction: row;
     gap: 50px;
-    align-items: center;
+    align-items: flex-start;
 }
 
 .footerInfos div{
@@ -525,13 +540,135 @@ footer{
     list-style: none;
     display: flex;
     flex-direction: row;
-    align-items: center;
+    align-items:flex-start;
+    margin-top: 10px;
 }
 
-.footerInfos img{
+#adresse{
+    line-height: 30px;
+}
+
+.footerInfos div ul li img{
     height:24px;
     padding: 0;
     margin: 0;
+    margin-right: 20px;
+}
+
+.footerInfos p{
+    margin: 0;
+}
+
+/*buttons footer*/
+#buttonFooter{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+
+/*Suivez nous + lien réseaux*/
+#reseaux{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    gap: 30px;
+    align-items: center;
+    justify-content: center;
+}
+
+
+
+/*séparateur footer*/
+footer span{
+    height: 1px;
+    width: 82vw;
+    background-color: #44DD8A;
+    margin:20px 0px;
+    padding: 0;
+}
+
+/*Footer*/
+footer{
+    display:flex;
+    width: 100%;
+    flex-direction: column;
+    box-sizing: border-box;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    background-color: #152237;
+    color: white;
+    padding: 50px;
+    padding-bottom: 15vh;
+}
+
+#partOfFoot1{
+    width: 85%;
+    box-sizing: border-box;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    align-items: center;
+    justify-items:center;
+}
+
+#partOfFoot1 div:first-child { 
+    justify-self: start; 
+}
+
+#partOfFoot1 div:last-child  { 
+    justify-self: end; 
+} 
+
+#partOfFoot2{
+    width: 85%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#logofooter{
+    height: 100px;
+}
+
+/*Footer Mentions + Coordonnées */
+.footerInfos{
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+    align-items: flex-start;
+}
+
+.footerInfos div{
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+
+.footerInfos ul{
+    padding-left: 0;
+    margin-left: 0;
+}
+
+.footerInfos li{
+    list-style: none;
+    display: flex;
+    justify-content: flex-start;
+    flex-direction: row;
+    align-items:flex-start;
+    margin-top: 10px;
+}
+
+#adresse{
+    line-height: 30px;
+}
+
+.footerInfos div ul li img{
+    height:24px;
+    padding: 0;
+    margin: 0;
+    margin-right: 20px;
 }
 
 .footerInfos p{
@@ -562,6 +699,31 @@ footer{
 
 
 
+
+
+
+
+
+
+/*Téléphone*/
+@media (width <= 768px){
+    .cardContain, .cardContainer{
+        justify-content: center;
+    }
+    .cardContain{
+        flex-direction: column;
+    }
+}
+
+/*Tablette*/
+@media (768px < width >= 1250px ){
+    .cardContain, .cardContainer{
+        justify-content: center;
+    }
+    .cardContain{
+        flex-direction: column;
+    }
+}
 
 
 

@@ -222,7 +222,7 @@ article{
     margin: 0;
 }
 .prix p:nth-child(2){
-    font-size: 10px;
+    font-size: 15px;
     font-weight: 400;
     padding: 0;
     margin-left: 5px;
@@ -360,15 +360,21 @@ article{
     flex-direction: column;
     justify-content: center;
     width: 50vw;
+    height: auto;
     min-width: 500px;
+    box-sizing: border-box;
+    padding: 4%;
 }
 
 #textPropo h1{
+    font-size: 2.4em;
     font-weight: 900;
 }
 
 #textPropo p{
-    font-size: 1.4em;
+    font-size: 1.2em;
+    width: 40vw;
+    line-height: 30px;
 }
 
 #imgPropo{
@@ -383,6 +389,127 @@ article{
 #imgPropo img{
     height: 160px;
 }
+
+
+
+
+/*Nous contacter*/
+#contact{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#contact span{
+    background-color: #44DD8A;
+    height: 1px;
+    width: 400px;
+    margin-bottom: 20px;
+}
+
+#contact h1{
+    font-weight: 900;
+    font-size: 2.8em;
+}
+
+#contact form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+#contact form button{
+    width: 300px;
+    margin-top: 20px;
+    margin-bottom: 80px;
+}
+
+#nameMail{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 4vw;
+}
+
+#nameMail input{
+    border: none;
+    padding: 18px;
+    width: 32vw;
+    margin: 3vh;
+}
+
+textarea{
+    border:none ;
+    width: 74vw;
+    padding: 10px;
+    margin: 3vh;
+    height: 220px;
+}
+
+input, textarea{
+    color:white;
+    font-family: Montserrat;
+    font-size: 1em;
+}
+
+textarea::placeholder, #nameMail input::placeholder{
+    color: white;
+    font-family: Montserrat;
+    font-size: 1.2em;
+}
+
+
+
+/*Separator*/
+#separator{
+    height: 25px;
+    width: 100vw;
+    background-color: #44DD8A;
+}
+
+/*Footer*/
+footer{
+    display:flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    background-color: #152237;
+    color: white;
+}
+
+footer span{
+    height: 1px;
+    width: 1600px;
+    background-color: #44DD8A;
+}
+
+.partOfFoot{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+}
+
+.footerInfos{
+    display: flex;
+    flex-direction: column;
+}
+
+#reseaux{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    gap: 30px;
+    align-items: center;
+    justify-content: center;
+}
+
+
+
+
+
+
 
 
 

@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Klivio</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="Favicon.png" type="image/x-png">
 </head>
 <body>
     
@@ -15,8 +16,7 @@
         </div>
         <search>
             <form action="/search">
-                <label for="search-input" class="hidden">Rechercher une formation</label>
-                <input class="backgroundBleufoncé" type="search" id="search-input" placeholder="Rechercher" required>
+                <input class="backgroundBleufoncé" aria-label="Rechercher une formation" type="search" id="search-input" placeholder="Rechercher" required>
                 <img src="Icons/Icon-search.png" alt="logo loupe">
             </form>
         </search>
@@ -195,7 +195,7 @@
                     <div class="partList">
                         <img src="Icons/Icon-edit.png" alt="logo edit">
                         <p>Exercices et QCM pour la mise en pratique</p>
-                    </div>h5
+                    </div>
                     <div class="partList">
                         <img src="Icons/Icon-download.png" alt="logo téléchargement">
                         <p>Possibilité de télécharger/imprimer les formations</p>
@@ -262,13 +262,10 @@
         <span></span>        
         <form action="/contact" method="POST">
             <div id="nameMail">
-                <label for="name" class="hidden">Rentrez votre nom</label>
-                <input type="text" id="name" class="backgroundBleufoncé" name="nom" placeholder="Nom">
-                <label for="email" class="hidden">Rentrez votre mail</label>
-                <input type="email" id="email" class="backgroundBleufoncé" name="email" placeholder="Email">
+                <input type="text" aria-label="Rentrez votre nom" id="name" class="backgroundBleufoncé" name="nom" placeholder="Nom">
+                <input type="email" id="email" aria-label="Rentrez votre email" class="backgroundBleufoncé" name="email" placeholder="Email">
             </div>
-            <label for="message" class="hidden">Rentrez votre nom</label>
-            <textarea name="Message" id="message" class="backgroundBleufoncé" id="message" placeholder="Votre message" rows="6"></textarea>
+            <textarea name="Message" aria-label="Rentrez votre message à envoyer" id="message" class="backgroundBleufoncé" id="message" placeholder="Votre message" rows="6"></textarea>
             <button class="backgroundCyan" type="submit">Envoyer</button>
         </form>
     </section>
@@ -277,17 +274,18 @@
     
     <footer>
         <div class="partOfFoot">
-            <img src="logo.png" alt="logo klivio">
+            <img src="logo.png" id="logofooter" alt="logo klivio">
             <div class="footerInfos">
+                <div>
                 <h3>Mentions légales</h3>
                 <ul>
-                    <li><a href="index.html">CGU</a></li>
-                    <li><a href="index.html">CGV</a></li>
-                    <li><a href="index.html">FAQ</a></li>
-                    <li><a href="index.html">Contact</a></li>
+                    <li><a href="">CGU</a></li>
+                    <li><a href="">CGV</a></li>
+                    <li><a href="">FAQ</a></li>
+                    <li><a href="">Contact</a></li>
                 </ul>
             </div>
-            <div class="footerInfos">
+            <div>
                 <h3>Coordonnées</h3>
                 <ul>
                 <li><img src="Icons/marker-02.png" alt="logo stylo"><p>1 place république, 75003 Paris</p></li>
@@ -295,7 +293,8 @@
                 <li><img src="Icons/mail.png" alt="logo Mail"><p>contact@klivio.fr</p></li>
                 </ul>
             </div>
-            <div>
+            </div>
+            <div id="buttonFooter">
                 <button>Connexion</button>
                 <button class="backgroundCyan"> Inscription</button>
             </div>

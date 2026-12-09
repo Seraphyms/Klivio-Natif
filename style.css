@@ -67,7 +67,7 @@ nav input::placeholder{
 
 nav form img{
     position: absolute;
-    left: 63%;
+    left: 62.5%;
     top: 33px;
 }
 
@@ -175,7 +175,7 @@ article{
     padding: 2.5vh;
 }
 
-.textContainer h5{
+.textContainer h3{
     font-size: 25px;
     margin: 0;
 }
@@ -253,7 +253,7 @@ article{
 
 }
 
-#avis h1{
+#avis h2{
     font-size: 3em;
     font-weight: 900;
     padding-bottom: 2px;
@@ -311,7 +311,7 @@ article{
     height:auto
 }
 
-.info div h1{
+.info div h2{
     padding: 0;
     margin: 0;
     margin-bottom: 3vh;
@@ -333,7 +333,7 @@ article{
 }
 
 .list p{
-    font-size: 28px;
+    font-size: 24px;
     margin: 0%;
     max-width: 40vw;
 }
@@ -366,7 +366,7 @@ article{
     padding: 4%;
 }
 
-#textPropo h1{
+#textPropo h2{
     font-size: 2.4em;
     font-weight: 900;
 }
@@ -409,7 +409,7 @@ article{
     margin-bottom: 20px;
 }
 
-#contact h1{
+#contact h2{
     font-weight: 900;
     font-size: 2.8em;
 }
@@ -419,6 +419,7 @@ article{
     flex-direction: column;
     align-items: center;
 }
+
 #contact form button{
     width: 300px;
     margin-top: 20px;
@@ -468,34 +469,84 @@ textarea::placeholder, #nameMail input::placeholder{
     background-color: #44DD8A;
 }
 
+/*séparateur footer*/
+footer span{
+    height: 1px;
+    width: 85vw;
+    background-color: #44DD8A;
+    margin:50px 0;
+}
+
 /*Footer*/
 footer{
     display:flex;
     flex-direction: column;
+    box-sizing: border-box;
     flex-wrap: wrap;
     justify-content: center;
     align-items: center;
     background-color: #152237;
     color: white;
-}
-
-footer span{
-    height: 1px;
-    width: 1600px;
-    background-color: #44DD8A;
+    padding: 50px;
 }
 
 .partOfFoot{
+    width: 85vw;
     display: flex;
-    flex-wrap: wrap;
     flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
 }
 
+#logofooter{
+    height: 100px;
+}
+
+/*Footer Mentions + Coordonnées */
 .footerInfos{
     display: flex;
-    flex-direction: column;
+    flex-direction: row;
+    gap: 50px;
+    align-items: center;
 }
 
+.footerInfos div{
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+
+.footerInfos ul{
+    padding-left: 0;
+    margin-left: 0;
+}
+
+.footerInfos li{
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.footerInfos img{
+    height:24px;
+    padding: 0;
+    margin: 0;
+}
+
+.footerInfos p{
+    margin: 0;
+}
+
+/*buttons footer*/
+#buttonFooter{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+
+/*Suivez nous + lien réseaux*/
 #reseaux{
     display: flex;
     flex-wrap: wrap;

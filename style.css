@@ -327,7 +327,7 @@ article{
 }
 
 .info img{
-    height:clamp(250px,50vw,550px);
+    height:clamp(200px,50vw,550px);
     margin: 3vh 0;
 
 }

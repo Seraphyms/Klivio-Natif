@@ -2,7 +2,7 @@
 
 /*Base*/
 html{
-    scrollbar-gutter: stable
+    scrollbar-gutter: stable;
 }
 
 body{
@@ -10,6 +10,7 @@ body{
     margin: 0;
     color: #152237;
     font-family:Montserrat;
+    overflow-x: hidden;
 }
 
 
@@ -39,7 +40,7 @@ nav{
 }
 
 #logoFenetre img{
-    height: 2vw;
+    height: clamp(30px,5vw,40px);
     margin-left: 10px;
 }
 
@@ -80,8 +81,10 @@ nav form img{
     gap: 2vw;
 }
 
-
-
+nav #burburgur{
+    display: none;
+    height: 80px;
+} 
 
 /*Headerrr*/
 header{
@@ -91,7 +94,7 @@ header{
     background-repeat:no-repeat;
     background-size: cover;
     box-sizing: border-box;
-    width:100%;
+    width:100;
     margin:0;
     display:flex;
     flex-wrap: wrap;
@@ -140,6 +143,7 @@ header button{
     display: flex;
     flex-direction: column;
     flex-wrap: wrap;
+    max-width: 100vw;
     padding: 0 100px;
 }
 
@@ -309,7 +313,7 @@ article{
     box-sizing:border-box;
     display: flex;
     flex-wrap: wrap;
-    max-width: 100%;
+    width: 100vw;
 
     justify-content:space-around;
     align-items: center;
@@ -400,7 +404,7 @@ article{
 }
 
 #imgPropo{
-    width: 50%;
+    width: 50vw;
     background-color: #152237;
     display: flex;
     justify-content: center;
@@ -433,7 +437,7 @@ article{
 
 #contact h2{
     font-weight: 900;
-    font-size: clamp(15px,8vw,40px);GAY GAY ERROR
+    font-size: 40px;
 }
 
 #contact form{
@@ -451,30 +455,32 @@ article{
 #nameMail{
     display: flex;
     flex-direction: row;
+    justify-content: center;
     flex-wrap: wrap;
-    gap: 4vw;
+    gap:clamp(20px,1vw,60px);
 }
 
 #nameMail input{
     border: none;
     padding: 18px;
-    width: clamp(350px,80vw,600px);
-    margin: 3vh;
+    margin: 10px;
+    width: 600px;
 }
 
 textarea{
     border:none ;
-    width: 74vw;
-    padding: 10px;
-    margin: 3vh;
-    height: 220px;
+    padding: 18px;
+    width: 1260px;
+    height: 250px;
 }
 
 input, textarea{
     color:white;
     font-family: Montserrat;
     font-size: 1em;
+    
 }
+
 
 textarea::placeholder, #nameMail input::placeholder{
     color: white;
@@ -491,109 +497,6 @@ textarea::placeholder, #nameMail input::placeholder{
     background-color: #44DD8A;
 }
 
-/*séparateur footer*/
-footer span{
-    height: 1px;
-    width: 85vw;
-    background-color: #44DD8A;
-    margin:50px 0;
-}
-
-/*Footer*/
-footer{
-    display:flex;
-    flex-direction: column;
-    box-sizing: border-box;
-    flex-wrap: wrap;
-    justify-content: center;
-    align-items: center;
-    background-color: #152237;
-    color: white;
-    padding: 50px;
-}
-
-#partOfFoot1{
-    width: 100vw;
-    box-sizing: border-box;
-    display: grid;
-    grid-template-columns: 1fr auto 1fr;
-    align-items: center;
-    justify-items:center;
-}
-
-#partOfFoot2{
-    width: 85vw;
-    display: flex;
-    flex-direction: row;
-    justify-content: space-between;
-    align-items: center;
-}
-
-#logofooter{
-    height: 100px;
-}
-
-/*Footer Mentions + Coordonnées */
-.footerInfos{
-    display: flex;
-    flex-direction: row;
-    gap: 50px;
-    align-items: flex-start;
-}
-
-.footerInfos div{
-    display: flex;
-    flex-direction: column;
-    text-align: left;
-}
-
-.footerInfos ul{
-    padding-left: 0;
-    margin-left: 0;
-}
-
-.footerInfos li{
-    list-style: none;
-    display: flex;
-    flex-direction: row;
-    align-items:flex-start;
-    margin-top: 10px;
-}
-
-#adresse{
-    line-height: 30px;
-}
-
-.footerInfos div ul li img{
-    height:24px;
-    padding: 0;
-    margin: 0;
-    margin-right: 20px;
-}
-
-.footerInfos p{
-    margin: 0;
-}
-
-/*buttons footer*/
-#buttonFooter{
-    display: flex;
-    flex-direction: column;
-    gap: 15px;
-}
-
-
-/*Suivez nous + lien réseaux*/
-#reseaux{
-    display: flex;
-    flex-wrap: wrap;
-    flex-direction: row;
-    gap: 30px;
-    align-items: center;
-    justify-content: center;
-}
-
-
 
 /*séparateur footer*/
 footer span{
@@ -607,7 +510,7 @@ footer span{
 /*Footer*/
 footer{
     display:flex;
-    width: 100%;
+    width: 100vw;
     flex-direction: column;
     box-sizing: border-box;
     flex-wrap: wrap;
@@ -646,6 +549,7 @@ footer{
 
 #logofooter{
     height: 100px;
+    margin-bottom: 30px;
 }
 
 /*Footer Mentions + Coordonnées */
@@ -721,8 +625,22 @@ footer{
 
 
 
-/*Téléphone*/
+/*Tablette*/
 @media (width <= 1250px){
+    /*Nav*/
+    #logoFenetre a, nav form, nav #buttons{
+        display: none;
+    }
+    
+    nav{
+        display: flex;
+        justify-content: space-around;
+    }
+
+    nav #burburgur{
+    display: flex;
+    } 
+    
     /*header*/
 
     header p{
@@ -739,7 +657,7 @@ footer{
         text-align: center;
         margin-top: 30px;
         margin-bottom: 0;
-        padding: 0;
+        padding: 10px;
     }
 
     .cardContain, .cardContainer{
@@ -808,13 +726,63 @@ footer{
         display: none;
     }
 
+    #contact form{
+        gap:25px;
+        width: 100vw;
+    }
+
+    #textareaplace
+
+    #nameMail{
+        gap:25px;
+        margin: 0;
+    }
+
+    #nameMail input{
+        width: 85vw;
+        margin: 0;
+    }
+    #contact form button{
+    width: 85%;
+    }
+
+    #contact form textarea{
+        width:85vw;
+    }
+
+    /*footer*/
+
     footer{
-        display: none;
+        padding-bottom:5vh;
+    }
+    
+    #partOfFoot1{
+        display: flex;
+        flex-direction: column;
+        flex-wrap: wrap;
+    }
+
+    .footerInfos{
+        flex-direction: column;
+        gap:5px;
+    }
+
+    .footerInfos div {
+        align-items: center;
+    }
+    
+    .footerInfos div:first-of-type ul li{
+        display: flex;
+        justify-content: center;
+    }
+
+    footer span, #partOfFoot2, #buttonFooter{
+        display:none;
     }
 }
 
-/*Tablette*/
-@media (768px < width >= 12.50px ){
+/*Téléphone*/
+@media (width <= 750px){
     .cardContain, .cardContainer{
         justify-content: center;
     }

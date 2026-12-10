@@ -14,7 +14,6 @@ body{
 
 
 
-
 /*Nav !*/
 nav{
     width: calc(100vw-20px);
@@ -78,7 +77,7 @@ nav form img{
     flex-wrap: wrap;
     align-items: self-end;
     padding-right: 6vw;
-    gap: 1vw;
+    gap: 2vw;
 }
 
 
@@ -91,15 +90,17 @@ header{
     background-position: center;
     background-repeat:no-repeat;
     background-size: cover;
-    height: 53vh;
-    width:100vw;
+    box-sizing: border-box;
+    width:100%;
     margin:0;
     display:flex;
     flex-wrap: wrap;
     align-items: center;
     justify-content: center;
+    text-align: center;
     flex-direction: column;
     z-index:0;
+    padding:10%;
 }
 
 header::before{
@@ -113,14 +114,14 @@ header::before{
 header h1{
     margin:0;
     z-index: 1;
-    font-size: 56px;
-    font-weight: 900;
+    font-size:clamp(35px,3vw, 56px);
+    font-weight: 800;
 }
 
 header p{
     margin-top: 5px;
     z-index: 1;
-    font-size: 22px;
+    font-size: clamp(22px,3vw, 22px);;
     font-weight: 500;
 
 }
@@ -134,7 +135,7 @@ header button{
 
 
 
-/*Formations + populaire*/
+/*Formations + populaire*/  
 .form{
     display: flex;
     flex-direction: column;
@@ -161,31 +162,30 @@ header button{
     flex-wrap: wrap;
     justify-content: space-between;
     color: #152237;
+    margin: 0;
 }
 
-/*txt articles*/
 article{
-    width: 18vw;
-    min-width: 300px;
+    display: block;
+    width: 350px;
+    margin: 20px;
 }
 
 .textContainer{
     display: flex;
     flex-direction: column;
-    flex-wrap: wrap;
-    justify-content: space-around;
-    gap: 10px;
-    padding: 2.5vh;
+    gap: 1.2vh;
 }
 
 .textContainer h3{
-    font-size: 25px;
+    font-size: 28px;
     margin: 0;
+    margin-top: 24px;
 }
 
 .textContainer p{
     margin: 0;
-    font-size: 1em;
+    font-size: 1.1em;
 
 }
 
@@ -201,10 +201,10 @@ article{
     position: relative;
 }
 
-.imgContainer img{
+.imgContainer img{  justify-content: center;
     width: 18vw;
-    min-width: 300px;
-}
+    min-width: 350px;
+} 
 
 /*étiquette prix*/
 .prix{
@@ -252,7 +252,6 @@ article{
     width: 100%;
     box-sizing: border-box;
     flex-wrap: wrap;
-    padding: 5vh 5vw;
     align-items: center;
     justify-content: center;
     margin-bottom: 4vh;
@@ -260,7 +259,7 @@ article{
 }
 
 #avis h2{
-    font-size: 3em;
+    font-size: clamp(35px,6vw,48px);
     font-weight: 900;
     padding-bottom: 2px;
 }
@@ -269,6 +268,7 @@ article{
     display: flex;
     flex-wrap: wrap;
     flex-direction: row;
+    justify-content: center;
     gap: 35px;
 }
 
@@ -276,18 +276,22 @@ article{
 .card{
     display: flex;
     flex-direction: column;
-    width: 37vw;
+    width: clamp(20px,90vw,700px);
     gap: 1vh;
 }
 
-.card h2{
+.card h3{
     margin:0;
+    font-weight: 700;
+    font-size: 28px;
+
 }
 
 .card p{
     margin-top:10px;
     line-height:30px;
     font-weight: 400;
+
 }
 
 .pdp{
@@ -297,14 +301,19 @@ article{
 }
 
 
+
+
 /*aventages! + creer form*/
 .info{
     background-color: #F5F5F5;
+    box-sizing:border-box;
     display: flex;
     flex-wrap: wrap;
     max-width: 100%;
+
     justify-content:space-around;
-    padding: 53px;
+    align-items: center;
+    padding: clamp(30px,1vw,53px);
 }
 
 .info div{
@@ -314,41 +323,48 @@ article{
 }
 
 .info img{
-    height:auto
+    height:clamp(250px,50vw,550px);
+    margin: 3vh 0;
+
 }
 
 .info div h2{
     padding: 0;
     margin: 0;
-    margin-bottom: 3vh;
     font-weight: 900;
-    font-size: 2.5em;
+    line-height: 50px;
+    font-size: clamp(35px, 3vw, 35px);
+    padding-bottom: 20px;
 }
 
 .list{
     display: flex;   
     flex-direction: column;
+    padding-bottom: 40px;
 
 }
 
 .list div{
     display: flex;
     flex-direction: row;
-    flex-wrap: wrap;
     align-items: center;
 }
 
 .list p{
-    font-size: 24px;
+    font-size: clamp(20px,2vw,24px);
     margin: 0%;
     max-width: 40vw;
 }
 
 .list img{
-    height:34px;
-    width: 34px;
-    padding-right: 45px;
+    height:clamp(28px,5vw,34px);
+    width: (28px,2vw,34px);
+    padding-right: clamp(10px,2vw,45px);
     margin: 0%;
+}
+
+#alternateTitle{
+    display:none;
 }
 
 
@@ -356,44 +372,44 @@ article{
 /*A propos*/
 #propos{
     display: flex;
+    flex-direction: row;
     flex-wrap: wrap;
     width: 100vw;
-    height: 70vh;
 }
 
 #textPropo{
     display: flex;
     flex-direction: column;
     justify-content: center;
+    align-items: center;
     width: 50vw;
-    height: auto;
-    min-width: 500px;
     box-sizing: border-box;
     padding: 4%;
 }
 
 #textPropo h2{
-    font-size: 2.4em;
+    font-size: clamp(1.8em,4vw,2.4em);
     font-weight: 900;
+    padding: 0 15px;
 }
 
 #textPropo p{
     font-size: 1.2em;
-    width: 40vw;
+    width: 90%;
     line-height: 30px;
 }
 
 #imgPropo{
-    width: 50vw;
-    min-width: 500px;
+    width: 50%;
     background-color: #152237;
     display: flex;
     justify-content: center;
     align-items: center;
+    
 }
 
 #imgPropo img{
-    height: 160px;
+    width: clamp(250px, 50vw ,500px);
 }
 
 
@@ -417,7 +433,7 @@ article{
 
 #contact h2{
     font-weight: 900;
-    font-size: 2.8em;
+    font-size: clamp(15px,8vw,40px);GAY GAY ERROR
 }
 
 #contact form{
@@ -442,7 +458,7 @@ article{
 #nameMail input{
     border: none;
     padding: 18px;
-    width: 32vw;
+    width: clamp(350px,80vw,600px);
     margin: 3vh;
 }
 
@@ -706,17 +722,99 @@ footer{
 
 
 /*Téléphone*/
-@media (width <= 768px){
+@media (width <= 1250px){
+    /*header*/
+
+    header p{
+        margin-top: 30px;
+    }
+
+    /*formation*/
+
+    .form{
+        padding: 0;
+    }
+
+    .form h2{
+        text-align: center;
+        margin-top: 30px;
+        margin-bottom: 0;
+        padding: 0;
+    }
+
     .cardContain, .cardContainer{
         justify-content: center;
     }
     .cardContain{
         flex-direction: column;
     }
+
+    /*avis*/
+
+    #avis{
+        height: auto;
+    }
+
+    .card{    
+        align-items: center;
+    }
+
+    .card p{
+        margin: 0 5%;
+    }
+
+    /*aventages + créer*/
+
+    .info div h2{
+        text-align: center;
+    }
+
+    .list p{
+        max-width: 80vw;
+    }
+
+    #alternateTitle{
+        display: block;
+        font-weight: 900;
+        font-size: 34px;
+        text-align: center;
+        margin: 0;
+        padding: 0;
+    }
+
+    #initialTitle{
+        display: none;
+    }
+
+    /*a propos*/
+    #textPropo, #imgPropo{
+        width: 100vw;
+    }
+
+    #imgPropo{
+        height: 40vh;
+        margin: 0;
+        padding: 0;
+    }
+
+    #textPropo h2{
+        text-align: center;
+        margin: 0;
+        margin-top: 15px;
+    }
+
+    /*contacter*/
+    #contact span{
+        display: none;
+    }
+
+    footer{
+        display: none;
+    }
 }
 
 /*Tablette*/
-@media (768px < width >= 1250px ){
+@media (768px < width >= 12.50px ){
     .cardContain, .cardContainer{
         justify-content: center;
     }

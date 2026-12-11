@@ -24,8 +24,18 @@
             <button >Connexion</button>
             <button class="gradient">Inscription</button>
         </div>
+
         <div id="burburgur">
-            <img id=""src="Icons/Hamburbur.png" alt="">
+            <input id="toggle" type="checkbox">
+            <label for="toggle">
+                <img src="Icons/Hamburbur.png" alt="icon de menu défilant">
+            </label>
+        </div>
+
+        <div id="navburgur">
+            <a href="">Formations</a>
+            <a href="">Recherche</a>
+            <a href="">Connexion</a>
         </div>
     </nav>
     
@@ -157,8 +167,7 @@
                         <p>15,99€</p>
                         <p class="barré">60€</p>
                     </div>
-                </div>#imgPropo{
-    width: 50vw;
+                </div>
                 <div class="textContainer">
                     <h3>Leadership positif</h3>
                     <p>Marc Nguyen | Consultant</p>
@@ -270,7 +279,7 @@
                 <input type="text" aria-label="Rentrez votre nom" id="name" class="backgroundBleufoncé" name="nom" placeholder="Nom">
                 <input type="email" id="email" aria-label="Rentrez votre email" class="backgroundBleufoncé" name="email" placeholder="Email">
             </div>
-            <textarea name="Message" aria-label="Rentrez votre message à envoyer" id="message" class="backgroundBleufoncé" id="message" placeholder="Votre message" rows="6"></textarea>
+            <textarea name="Message" aria-label="Rentrez votre message à envoyer" class="backgroundBleufoncé" id="message" placeholder="Votre message" rows="6"></textarea>
             <button class="backgroundCyan" type="submit">Envoyer</button>
         </form>
     </section>

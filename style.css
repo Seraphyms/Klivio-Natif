@@ -8,7 +8,6 @@ html{
 body{
     padding: 0;
     margin: 0;
-    color: #152237;
     font-family:Montserrat;
     overflow-x: hidden;
 }
@@ -938,7 +937,7 @@ svg{
 }
 
 .texteNoir{
-    color: black;
+    color: #000000;
 }
 
 .texteBlanc{
@@ -952,7 +951,7 @@ svg{
     background-color: #152237;
 }
 
-#gradient{
+.gradient{
     background: linear-gradient(45deg,#44DD8A, #15B7E2);
 }
 

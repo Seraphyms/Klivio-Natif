@@ -17,13 +17,11 @@ body{
 /*Nav !*/
 nav{
     position: relative;
-    width: calc(100vw-20px);
+    width: 100vw;
     height: 52px;
     display: grid;
     grid-template-columns: 1fr auto 1fr;
     align-items: center;
-    flex-direction: row;
-    align-items:center;
     padding-top: 1.2vw;
     padding-bottom: 1.2vw;
     color: white;

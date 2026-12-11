@@ -882,7 +882,40 @@ button{
     height: 45px;
     padding-left: 30px;
     padding-right: 30px;
+    transition: transform 0.2s ease;
 }
+
+button:hover{
+    transform: translateY(-0.25em);
+    box-shadow: 0 0 0.5em 0em white;
+    cursor: pointer;
+}
+
+#gradient:hover{
+    box-shadow: 0 0 0.5em 0em #129fc6;
+} 
+
+button.backgroundBleufoncé:hover{
+    box-shadow:0 0 0.5em 0em #152237 ;
+}
+
+button.backgroundCyan:hover{
+        box-shadow:0 0 0.5em 0em #44dd8a ;
+
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
 
 svg{
     height: 24px;
@@ -907,7 +940,7 @@ svg{
     background-color: #152237;
 }
 
-.gradient{
+#gradient{
     background: linear-gradient(45deg,#44DD8A, #15B7E2);
 }
 

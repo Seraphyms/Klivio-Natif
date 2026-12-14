@@ -10,6 +10,7 @@ body{
     margin: 0;
     font-family:Montserrat;
     overflow-x: hidden;
+    color:#152237;
 }
 
 
@@ -165,7 +166,7 @@ header{
     background-repeat:no-repeat;
     background-size: cover;
     box-sizing: border-box;
-    width:100;
+    width:100%;
     margin:0;
     display:flex;
     flex-wrap: wrap;
@@ -190,12 +191,13 @@ header h1{
     z-index: 1;
     font-size:clamp(35px,3vw, 56px);
     font-weight: 800;
+    color: #152237;
 }
 
 header p{
     margin-top: 5px;
     z-index: 1;
-    font-size: clamp(22px,3vw, 22px);;
+    font-size: clamp(22px,3vw, 22px);
     font-weight: 500;
 
 }
@@ -404,7 +406,7 @@ article{
     height:clamp(200px,60vw,550px) ;
     max-width: 90%;
     object-fit: contain; 
-    margin: 3vh 0;
+    margin: clamp(5px,2vh,10px) 0;
 }
 
 .info div h2{
@@ -468,9 +470,9 @@ article{
 }
 
 #textPropo h2{
-    font-size: clamp(1.8em,4vw,2.4em);
+    font-size: clamp(2.1em,4vw,2.4em);
     font-weight: 900;
-    padding: 0 15px;
+    padding: 20px 35px;
 }
 
 #textPropo p{

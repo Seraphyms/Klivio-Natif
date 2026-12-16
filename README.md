@@ -1,5 +1,5 @@
 ### Klivio-Natif
-Projet 1.1 - Webacadémie : Création site statique HTML CSS Natif
+Projet 1.1 - Webacadémie : Site statique HTML CSS Natif
                                                     <br>
                                                     <br>
 ⠀⠀⠀⠀⠀⢀⣀⡤⠤⠶⠄⠠⡶⢤⠤⣀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀<br>
